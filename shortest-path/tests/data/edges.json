@@ -1,0 +1,54 @@
+[
+    {
+      "source": "Honolulu",
+      "destination": "Chicago"
+    },
+    {
+      "source": "Honolulu",
+      "destination": "San Francisco"
+    },
+    {
+      "source": "Honolulu",
+      "destination": "Los Angeles"
+    },
+    {
+      "source": "Chicago",
+      "destination": "Boston"
+    },
+    {
+      "source": "Chicago",
+      "destination": "New York"
+    },
+    {
+      "source": "San Francisco",
+      "destination": "Boston"
+    },
+    {
+      "source": "San Francisco",
+      "destination": "New York"
+    },
+    {
+      "source": "San Francisco",
+      "destination": "Atlanta"
+    },
+    {
+      "source": "Los Angeles",
+      "destination": "New York"
+    },
+    {
+      "source": "Los Angeles",
+      "destination": "Atlanta"
+    },
+    {
+      "source": "Boston",
+      "destination": "Heathrow London"
+    },
+    {
+      "source": "New York",
+      "destination": "Heathrow London"
+    },
+    {
+      "source": "Atlanta",
+      "destination": "Heathrow London"
+    }
+  ]

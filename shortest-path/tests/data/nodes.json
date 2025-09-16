@@ -1,0 +1,34 @@
+[
+    {
+      "location": "Honolulu",
+      "position": [21.315603, -157.858093]
+    },
+    {
+      "location": "Chicago",
+      "position": [41.881832, -87.623177]
+    },
+    {
+      "location": "San Francisco",
+      "position": [37.773972, -122.431297]
+    },
+    {
+      "location": "Los Angeles",
+      "position": [34.052235, -118.243683]
+    },
+    {
+      "location": "Boston",
+      "position": [42.361145, -71.057083]
+    },
+    {
+      "location": "New York",
+      "position": [40.730610, -73.935242]
+    },
+    {
+      "location": "Atlanta",
+      "position": [33.753746, -84.386330]
+    },
+    {
+      "location": "Heathrow London",
+      "position": [51.470020, -0.454295]
+    }
+  ]

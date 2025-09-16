@@ -1,0 +1,29 @@
+[package]
+name = "taho_shortest_path_api"
+version = "0.1.0"
+edition = "2024"
+authors = ["Rohan Kotwani"]
+license = "MIT OR Apache-2.0"
+
+[lib]
+name = "taho_shortest_path_api"
+path = "src/lib.rs"
+
+[[bin]]
+name = "main-bin"
+path = "src/main.rs"
+required-features = []
+
+[dependencies]
+anyhow = "1.0.99"
+axum = "0.7"
+serde = { version = "1.0.219", features = ["derive"] }
+serde_json = "1.0.143"
+thiserror = "1.0"
+tokio = { version = "1.47.1", features = ["full"] }
+tracing-subscriber = "0.3.20"
+
+good_lp = { version = "1.14.0", features = ["minilp"], default-features = false}
+
+
+

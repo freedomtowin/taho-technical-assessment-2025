@@ -1,0 +1,67 @@
+[
+  {
+    "source": "Honolulu",
+    "destination": "Chicago",
+    "distance": 6838
+  },
+  {
+    "source": "Honolulu",
+    "destination": "San Francisco",
+    "distance": 3852
+  },
+  {
+    "source": "Honolulu",
+    "destination": "Los Angeles",
+    "distance": 4119
+  },
+  {
+    "source": "Chicago",
+    "destination": "Boston",
+    "distance": 1365
+  },
+  {
+    "source": "Chicago",
+    "destination": "New York",
+    "distance": 1149
+  },
+  {
+    "source": "San Francisco",
+    "destination": "Boston",
+    "distance": 4334
+  },
+  {
+    "source": "San Francisco",
+    "destination": "New York",
+    "distance": 4136
+  },
+  {
+    "source": "San Francisco",
+    "destination": "Atlanta",
+    "distance": 3438
+  },
+  {
+    "source": "Los Angeles",
+    "destination": "New York",
+    "distance": 3942
+  },
+  {
+    "source": "Los Angeles",
+    "destination": "Atlanta",
+    "distance": 3110
+  },
+  {
+    "source": "Boston",
+    "destination": "Heathrow London",
+    "distance": 5243
+  },
+  {
+    "source": "New York",
+    "destination": "Heathrow London",
+    "distance": 5544
+  },
+  {
+    "source": "Atlanta",
+    "destination": "Heathrow London",
+    "distance": 6749
+  }
+]
